@@ -1,0 +1,6 @@
+{
+  "name": "مطعم بيتزا مصراوى - Masrawy Pizza",
+  "description": "الموقع الرسمي لطلبات أونلاين لمطعم بيتزا مصراوى في فيصل، السويس. تصفح المنيو، خصص بيتزتك المفضلة، واطلب عبر واتساب أو الهاتف على مدار 24 ساعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
